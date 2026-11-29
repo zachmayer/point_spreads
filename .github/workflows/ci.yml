@@ -34,7 +34,7 @@ jobs:
           python-version: '3.13'
           
       - name: Setup UV
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
       
