@@ -41,7 +41,7 @@ I also plan to set up GitHub Action to automatically update this data during the
 * NCAA Basketball Scores And Odds Archives goes back to 2007-2008
 * The Prediction Tracker goes back to 2003-2004
 
-The database currently goes back to 2010-2011. I have not yet tried to clean up and append the 2003-2010 data, but this work could be done in the future. Check out [data/other_sources/](data/other_sources/) to see the 2003-2010 data from prediction tracker and 2007-2011 for the scores and odds archive. Once these files are integrated with the main DB, I will delete them.
+The database currently runs from 2010-2011 through 2023-2024. I have not yet tried to clean up and append the 2003-2010 data, but this work could be done in the future. Check out [data/other_sources/](data/other_sources/) to see the 2003-2010 data from prediction tracker and 2007-2011 for the scores and odds archive. Once these files are integrated with the main DB, I will delete them.
 
 ### Non spread/totals
 
